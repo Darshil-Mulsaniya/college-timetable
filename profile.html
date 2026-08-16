@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =====================================================
+         THEME INITIALIZATION
+    ====================================================== -->
+
+    <script>
+        (function () {
+
+            const savedTheme =
+                localStorage.getItem("classflow-theme");
+
+            if (savedTheme) {
+
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme
+                );
+
+            }
+
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>ClassFlow | Profile</title>
+
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ClassFlow CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile-page.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- =========================================================
+     BACKGROUND
+========================================================== -->
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+
+    <!-- =========================================================
+     NAVBAR
+========================================================== -->
+
+    <nav class="main-navbar">
+        <div class="container-fluid px-lg-4">
+            <div class="navbar-inner">
+
+                <!-- Brand -->
+
+                <a href="index.html" class="brand">
+                    <span class="brand-icon">
+                        <i class="bi bi-calendar2-week-fill"></i>
+                    </span>
+
+                    <span>
+                        <strong>
+                            ClassFlow
+                        </strong>
+                        <small>
+                            Smart Timetable
+                        </small>
+                        <small class="app-version" id="appVersion">
+                            v1.0.0
+                        </small>
+                    </span>
+                </a>
+
+                <!-- Navigation -->
+                <div class="desktop-nav">
+                    <a href="index.html#dashboard" class="nav-link">
+                        <i class="bi bi-grid-1x2-fill"></i>
+                        Dashboard
+                    </a>
+
+                    <a href="index.html#timetable" class="nav-link">
+                        <i class="bi bi-calendar3"></i>
+                        Timetable
+                    </a>
+
+                    <a href="profile.html" class="nav-link active">
+                        <i class="bi bi-person-circle"></i>
+                        Profile
+                    </a>
+                </div>
+
+                <!-- Actions -->
+
+                <div class="navbar-actions">
+                    <button class="icon-button" id="themeButton" type="button" title="Toggle theme"
+                        aria-label="Toggle theme">
+                        <i class="bi bi-moon-stars-fill"></i>
+                    </button>
+
+                    <div class="profile-wrapper">
+                        <button class="profile-button" id="profileButton" type="button" aria-expanded="false"
+                            aria-haspopup="true" aria-label="Open profile menu">
+                            <span class="profile-avatar" id="profilePageAvatar">
+                                S
+                            </span>
+
+                            <span class="profile-text">
+                                <strong id="profileNavName">
+                                    Student
+                                </strong>
+
+                                <small id="navbarProfileDepartment">
+                                    IT Department
+                                </small>
+                            </span>
+
+                            <i class="bi bi-chevron-down"></i>
+
+                        </button>
+
+                        <!-- PROFILE DROPDOWN -->
+
+                        <div class="profile-dropdown" id="profileDropdown">
+
+                            <!-- Header -->
+
+                            <div class="profile-dropdown-header">
+                                <div class="profile-dropdown-avatar" id="dropdownProfileAvatar">
+                                    S
+                                </div>
+                                <div>
+                                    <strong id="dropdownProfileName">
+                                        Student
+                                    </strong>
+
+                                    <span id="dropdownProfileDepartment">
+                                        IT Department
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Information -->
+
+                            <div class="profile-info">
+                                <div class="profile-info-item">
+
+                                    <i class="bi bi-building"></i>
+
+                                    <div>
+                                        <span>
+                                            Department
+                                        </span>
+
+                                        <strong id="dropdownDepartment">
+                                            Information Technology
+                                        </strong>
+                                    </div>
+                                </div>
+
+                                <div class="profile-info-item">
+                                    <i class="bi bi-mortarboard-fill"></i>
+
+                                    <div>
+                                        <span>
+                                            Semester
+                                        </span>
+
+                                        <strong id="dropdownSemester">
+                                            Semester 1
+                                        </strong>
+                                    </div>
+                                </div>
+
+                                <div class="profile-info-item">
+
+                                    <i class="bi bi-people-fill"></i>
+
+                                    <div>
+                                        <span>
+                                            Batch
+                                        </span>
+
+                                        <strong id="dropdownBatch">
+                                            Batch 1
+                                        </strong>
+                                    </div>
+                                </div>
+
+                                <div class="profile-info-item">
+
+                                    <i class="bi bi-person-badge-fill"></i>
+
+                                    <div>
+                                        <span>
+                                            Roll Number
+                                        </span>
+
+                                        <strong id="dropdownRollNumber">
+                                            01
+                                        </strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Actions -->
+
+                            <div class="profile-dropdown-actions">
+
+                                <!-- My Profile -->
+
+                                <a href="profile.html" class="profile-menu-item">
+                                    <i class="bi bi-person-circle"></i>
+                                    <span>
+                                        My Profile
+                                    </span>
+                                </a>
+
+                                <!-- Profile Settings -->
+
+                                <a href="profile.html#settings" class="profile-menu-item">
+
+                                    <i class="bi bi-gear"></i>
+
+                                    <span id="editProfileButton">
+                                        Profile Settings
+                                    </span>
+                                </a>
+                            </div>
+
+                            <!-- Footer -->
+
+                            <div class="profile-dropdown-footer">
+                                <button type="button" class="profile-menu-item logout-item" id="logoutButton">
+                                    <i class="bi bi-box-arrow-right"></i>
+                                    <span>
+                                        Logout
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =========================================================
+     MAIN
+========================================================== -->
+
+    <main class="profile-page">
+
+        <div class="container-fluid profile-page-container">
+
+            <!-- =================================================
+             PAGE HEADER
+        ================================================== -->
+
+            <div class="profile-page-heading">
+                <div>
+                    <span class="section-eyebrow">
+                        ACCOUNT
+                    </span>
+
+                    <h1>
+                        My Profile
+                    </h1>
+
+                    <p>
+                        Your academic and student information
+                    </p>
+                </div>
+
+                <a href="index.html" class="profile-back-button">
+                    <i class="bi bi-arrow-left"></i>
+                    Back to Dashboard
+                </a>
+            </div>
+
+            <!-- =================================================
+             PROFILE HERO
+        ================================================== -->
+
+            <section class="profile-hero">
+                <div class="profile-hero-main">
+
+                    <!-- Avatar -->
+                    <div class="profile-page-avatar" id="navbarProfileAvatar">
+                        S
+                    </div>
+
+                    <!-- Identity -->
+                    <div class="profile-identity-content">
+                        <div class="profile-name-line">
+                            <h2 id="profilePageName">
+                                Student
+                            </h2>
+
+                            <span class="profile-active-badge">
+                                <span></span>
+                                Active
+                            </span>
+                        </div>
+
+                        <p id="profilePageDepartment">
+                            Information Technology
+                        </p>
+
+                        <div class="profile-identity-meta">
+                            <span id="profilePageSemester">
+                                <i class="bi bi-mortarboard-fill"></i>
+                                Semester 5
+                            </span>
+
+                            <span id="profilePageBatch">
+                                <i class="bi bi-people-fill"></i>
+                                Batch 1
+                            </span>
+
+                            <span id="profilePageRollNumber">
+                                <i class="bi bi-person-badge-fill"></i>
+                                Roll No. 01
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-hero-action">
+                    <span>
+                        Academic Year
+                    </span>
+
+                    <strong id="profilePageAcademicYear">
+                        2026–27
+                    </strong>
+                </div>
+            </section>
+
+            <!-- =====================================================
+     EDIT PROFILE
+====================================================== -->
+
+            <section class="profile-edit-section" id="profileEditSection" hidden>
+                <div class="profile-section-heading">
+                    <div>
+                        <span class="section-eyebrow">
+                            SETTINGS
+                        </span>
+
+                        <h2>
+                            Edit Profile
+                        </h2>
+                    </div>
+                </div>
+
+                <form class="profile-edit-form" id="profileEditForm">
+
+                    <!-- Full Name -->
+                    <div class="profile-form-group">
+
+                        <label for="editName">
+                            Full Name
+                        </label>
+
+                        <div class="profile-input-wrapper">
+                            <i class="bi bi-person"></i>
+                            <input type="text" id="editName" name="name" autocomplete="name" required maxlength="50">
+                        </div>
+
+                    </div>
+
+                    <!-- Roll Number -->
+
+                    <div class="profile-form-group">
+                        <label for="editRollNumber">
+                            Roll Number
+                        </label>
+
+                        <div class="profile-input-wrapper">
+                            <i class="bi bi-person-badge"></i>
+                            <input type="text" id="editRollNumber" name="rollNumber" required maxlength="2"
+                                pattern="[0-9]{2}">
+                        </div>
+                    </div>
+
+                    <!-- Batch -->
+
+                    <div class="profile-form-group">
+
+                        <label for="editBatch">
+                            Batch
+                        </label>
+
+                        <div class="profile-input-wrapper">
+                            <i class="bi bi-people-fill"></i>
+                            <select id="editBatch" name="batch" required>
+
+                                <option value="B1">
+                                    Batch 1
+                                </option>
+
+                                <option value="B2">
+                                    Batch 2
+                                </option>
+
+                                <option value="B3">
+                                    Batch 3
+                                </option>
+
+                                <option value="B4">
+                                    Batch 4
+                                </option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Semester -->
+
+                    <div class="profile-form-group">
+
+                        <label for="editSemester">
+                            Semester
+                        </label>
+
+                        <div class="profile-input-wrapper">
+                            <i class="bi bi-mortarboard-fill"></i>
+                            <select id="editSemester" name="semester" required>
+
+                                <option value="Semester 1">
+                                    Semester 1
+                                </option>
+
+                                <option value="Semester 2">
+                                    Semester 2
+                                </option>
+
+                                <option value="Semester 3">
+                                    Semester 3
+                                </option>
+
+                                <option value="Semester 4">
+                                    Semester 4
+                                </option>
+
+                                <option value="Semester 5">
+                                    Semester 5
+                                </option>
+
+                                <option value="Semester 6">
+                                    Semester 6
+                                </option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="profile-form-actions">
+                        <button type="button" class="profile-cancel-button" id="cancelProfileEdit">
+                            Cancel
+                        </button>
+
+                        <button type="submit" class="profile-save-button">
+                            <i class="bi bi-check2"></i>
+                            Save Changes
+                        </button>
+                    </div>
+
+                    <!-- Message -->
+
+                    <div class="profile-save-message" id="profileSaveMessage" role="status">
+                    </div>
+                </form>
+            </section>
+
+            <!-- =================================================
+             INFORMATION GRID
+        ================================================== -->
+            <section class="profile-section">
+                <div class="profile-section-heading">
+                    <div>
+                        <span class="section-eyebrow">
+                            STUDENT
+                        </span>
+
+                        <h2>
+                            Personal Information
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="profile-info-grid">
+
+                    <!-- Full Name -->
+
+                    <div class="profile-info-card">
+                        <div class="profile-info-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+
+                        <div>
+                            <span>
+                                Full Name
+                            </span>
+                            <strong id="profileFullName">
+                                Student
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Roll Number -->
+
+                    <div class="profile-info-card">
+                        <div class="profile-info-icon">
+                            <i class="bi bi-person-badge"></i>
+                        </div>
+
+                        <div>
+                            <span>
+                                Roll Number
+                            </span>
+                            <strong id="profilePersonalRoll">
+                                01
+                            </strong>
+                        </div>
+                    </div>
+
+
+                    <!-- Department -->
+
+                    <div class="profile-info-card">
+                        <div class="profile-info-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+
+                        <div>
+                            <span>
+                                Department
+                            </span>
+                            <strong id="profilePersonalDepartment">
+                                Information Technology
+                            </strong>
+                        </div>
+                    </div>
+
+
+                    <!-- Status -->
+
+                    <div class="profile-info-card">
+                        <div class="profile-info-icon success">
+                            <i class="bi bi-person-check-fill"></i>
+                        </div>
+
+                        <div>
+                            <span>
+                                Student Status
+                            </span>
+
+                            <strong id="profileStatus">
+                                Active
+                            </strong>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- =================================================
+             ACADEMIC INFORMATION
+        ================================================== -->
+
+            <section class="profile-section">
+
+                <div class="profile-section-heading">
+                    <div>
+                        <span class="section-eyebrow">
+                            ACADEMIC
+                        </span>
+
+                        <h2>
+                            Academic Information
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="academic-grid">
+
+                    <!-- Department -->
+
+                    <div class="academic-card">
+                        <div class="academic-card-top">
+                            <div class="academic-icon blue">
+                                <i class="bi bi-building"></i>
+
+                            </div>
+
+                            <span>
+                                DEPARTMENT
+                            </span>
+
+                        </div>
+
+                        <h3 id="profileAcademicDepartment">
+                            Information Technology
+                        </h3>
+
+                        <p>
+                            IT Department
+                        </p>
+                    </div>
+
+                    <!-- Semester -->
+
+                    <div class="academic-card">
+                        <div class="academic-card-top">
+                            <div class="academic-icon purple">
+                                <i class="bi bi-mortarboard-fill"></i>
+                            </div>
+
+                            <span>
+                                SEMESTER
+                            </span>
+                        </div>
+
+                        <h3 id="profileAcademicSemester">
+                            Semester 5
+                        </h3>
+
+                        <p>
+                            Current academic semester
+                        </p>
+                    </div>
+
+
+                    <!-- Batch -->
+                    <div class="academic-card">
+                        <div class="academic-card-top">
+                            <div class="academic-icon green">
+                                <i class="bi bi-people-fill"></i>
+
+                            </div>
+
+                            <span>
+                                BATCH
+                            </span>
+
+                        </div>
+
+                        <h3 id="profileAcademicBatch">
+                            Batch 1
+                        </h3>
+
+                        <p id="profileAcademicRollRange">
+                            Roll No. 01 – 20
+                        </p>
+                    </div>
+
+
+                    <!-- Academic Year -->
+
+                    <div class="academic-card">
+                        <div class="academic-card-top">
+                            <div class="academic-icon orange">
+                                <i class="bi bi-calendar3"></i>
+                            </div>
+                            <span>
+                                ACADEMIC YEAR
+                            </span>
+                        </div>
+
+                        <h3 id="profileAcademicYear">
+                            2026–27
+                        </h3>
+
+                        <p>
+                            Current academic year
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- =================================================
+             CLASS OVERVIEW
+        ================================================== -->
+
+            <section class="profile-section">
+                <div class="profile-section-heading">
+                    <div>
+                        <span class="section-eyebrow">
+                            CLASS
+                        </span>
+
+                        <h2>
+                            Class Overview
+                        </h2>
+                    </div>
+                </div>
+
+
+                <div class="class-overview">
+                    <div class="class-overview-item">
+                        <div class="class-overview-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+
+                        <div>
+                            <strong id="profileTotalStudents">
+                                80
+                            </strong>
+
+                            <span>
+                                Total Students
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="class-overview-divider"></div>
+
+                    <div class="class-overview-item">
+                        <div class="class-overview-icon">
+                            <i class="bi bi-person-fill"></i>
+                        </div>
+
+                        <div>
+                            <strong id="profileBatchStudents">
+                                20
+                            </strong>
+
+                            <span>
+                                Students in B1
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="class-overview-divider"></div>
+
+                    <div class="class-overview-item">
+                        <div class="class-overview-icon">
+                            <i class="bi bi-book-fill"></i>
+                        </div>
+
+                        <div>
+                            <strong id="profileClassName">
+                                IT
+                            </strong>
+                            <span>
+                                Class / Department
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================================================
+             QUICK ACTIONS
+        ================================================== -->
+
+            <section class="profile-section">
+                <div class="profile-section-heading">
+                    <div>
+                        <span class="section-eyebrow">
+                            QUICK ACTIONS
+                        </span>
+                        <h2>
+                            Continue with ClassFlow
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="profile-actions-grid">
+                    <a href="index.html#timetable" class="profile-action-card">
+                        <div class="profile-action-icon blue">
+                            <i class="bi bi-calendar-week"></i>
+                        </div>
+                        <div>
+                            <strong>
+                                View Timetable
+                            </strong>
+
+                            <span>
+                                See your complete weekly schedule
+                            </span>
+
+                        </div>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                    <a href="index.html#dashboard" class="profile-action-card">
+
+                        <div class="profile-action-icon purple">
+                            <i class="bi bi-grid-1x2-fill"></i>
+                        </div>
+
+                        <div>
+                            <strong>
+                                Dashboard
+                            </strong>
+
+                            <span>
+                                Check current and upcoming lectures
+                            </span>
+                        </div>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- =========================================================
+     FOOTER
+========================================================== -->
+
+    <footer class="main-footer">
+        <div class="container-fluid profile-page-container">
+            <div class="footer-inner">
+                <div>
+                    <strong>
+                        ClassFlow
+                    </strong>
+
+                    <span>
+                        Created and Designed by Darshil Mulsaniya
+                    </span>
+                </div>
+
+                <div>
+                    © 2026 · Information Technology
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- =========================================================
+     JAVASCRIPT
+========================================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/app-config.js"></script>
+
+    <script src="js/profile.js"></script>
+    <script src="js/storage.js"></script>
+
+    <script src="js/theme.js"></script>
+
+    <script src="js/data.js"></script>
+    <script src="js/student-ui.js"></script>
+    <script src="js/profile-setting.js"></script>
+
+
+
+</body>
+
+</html>

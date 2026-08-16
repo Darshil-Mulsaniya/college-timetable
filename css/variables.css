@@ -1,0 +1,263 @@
+:root {
+
+    /* ================================
+       Brand
+    ================================= */
+
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --primary-light: #eef2ff;
+
+    --success: #10b981;
+    --success-light: #ecfdf5;
+
+    --warning: #f59e0b;
+    --warning-light: #fffbeb;
+
+    --danger: #ef4444;
+    --danger-light: #fef2f2;
+
+    --purple: #8b5cf6;
+    --purple-light: #f5f3ff;
+
+    --blue: #3b82f6;
+    --blue-light: #eff6ff;
+
+
+    /* ================================
+       Background
+    ================================= */
+
+    --background: #f6f7fb;
+
+    --surface: #ffffff;
+
+    --surface-soft: #fafbff;
+
+
+    /* ================================
+       Text
+    ================================= */
+
+    --text-primary: #111827;
+
+    --text-secondary: #6b7280;
+
+    --text-muted: #9ca3af;
+
+
+    /* ================================
+       Border
+    ================================= */
+
+    --border: #e5e7eb;
+
+
+    /* ================================
+       Extra UI
+    ================================= */
+
+    --navbar-background: rgba(255, 255, 255, 0.88);
+
+    --button-background: #ffffff;
+
+    --input-background: #ffffff;
+
+    --calendar-background: #ffffff;
+
+    --soft-background: #f8fafc;
+
+    --hover-background: #f8fafc;
+
+
+    /* ================================
+       Radius
+    ================================= */
+
+    --radius-sm: 10px;
+
+    --radius-md: 16px;
+
+    --radius-lg: 22px;
+
+    --radius-xl: 28px;
+
+
+    /* ================================
+       Shadows
+    ================================= */
+
+    --shadow-sm:
+        0 2px 8px rgba(15, 23, 42, 0.04);
+
+    --shadow-md:
+        0 8px 25px rgba(15, 23, 42, 0.07);
+
+    --shadow-lg:
+        0 18px 45px rgba(15, 23, 42, 0.10);
+
+
+    /* ================================
+       Animation
+    ================================= */
+
+    --transition-fast:
+        0.2s ease;
+
+    --transition:
+        0.3s ease;
+}
+
+
+/* =========================================================
+   DARK MODE VARIABLES
+========================================================= */
+
+[data-theme="dark"] {
+
+    /* ================================
+       Brand
+    ================================= */
+
+    --primary: #818cf8;
+
+    --primary-dark: #6366f1;
+
+    --primary-light: #25284a;
+
+
+    --success: #34d399;
+
+    --success-light: #12352b;
+
+
+    --warning: #fbbf24;
+
+    --warning-light: #3b2f12;
+
+
+    --danger: #f87171;
+
+    --danger-light: #3b1f23;
+
+
+    --purple: #a78bfa;
+
+    --purple-light: #2c2345;
+
+
+    --blue: #60a5fa;
+
+    --blue-light: #172b46;
+
+
+    /* ================================
+       Background
+    ================================= */
+
+    --background: #0b1020;
+
+    --surface: #111827;
+
+    --surface-soft: #151d2e;
+
+
+    /* ================================
+       Text
+    ================================= */
+
+    --text-primary: #f8fafc;
+
+    --text-secondary: #cbd5e1;
+
+    --text-muted: #94a3b8;
+
+
+    /* ================================
+       Border
+    ================================= */
+
+    --border: #263247;
+
+
+    /* ================================
+       Extra UI
+    ================================= */
+
+    --navbar-background: rgba(11, 16, 32, 0.88);
+
+    --button-background: #151d2e;
+
+    --input-background: #151d2e;
+
+    --calendar-background: #111827;
+
+    --soft-background: #151d2e;
+
+    --hover-background: #1b2538;
+
+
+    /* ================================
+       Shadows
+    ================================= */
+
+    --shadow-sm:
+        0 2px 8px rgba(0, 0, 0, 0.20);
+
+    --shadow-md:
+        0 8px 25px rgba(0, 0, 0, 0.28);
+
+    --shadow-lg:
+        0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================================================
+   DARK MODE VARIABLES
+========================================================= */
+
+[data-theme="dark"] {
+
+    /* Background */
+
+    --background: #0b1120;
+
+    --surface: #111827;
+
+    --surface-soft: #151d2e;
+
+
+    /* Text */
+
+    --text-primary: #f8fafc;
+
+    --text-secondary: #94a3b8;
+
+    --text-muted: #64748b;
+
+
+    /* Border */
+
+    --border: #263248;
+
+
+    /* Soft backgrounds */
+
+    --soft-background: #151d2e;
+
+    --calendar-background: #0f172a;
+
+
+    /* Brand */
+
+    --primary-light: #1e1b4b;
+
+    --success-light: #052e24;
+
+    --warning-light: #3a2608;
+
+    --danger-light: #3b1111;
+
+    --purple-light: #2e1065;
+
+    --blue-light: #172554;
+}

@@ -1,0 +1,549 @@
+{
+    "college": {
+        "name": "DR.S. & S. S. GHANDHY COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "department": "Information Technology",
+        "term": "261",
+        "semester": "Semester 1",
+        "room": "IT-06",
+        "effectiveFrom": "2026-08-07"
+    },
+
+    "batches": [
+        {
+            "id": "B1",
+            "name": "Batch 1",
+            "studentsFrom": 1,
+            "studentsTo": 20,
+            "rollFrom": "IT-01",
+            "rollTo": "IT-20"
+        },
+        {
+            "id": "B2",
+            "name": "Batch 2",
+            "studentsFrom": 21,
+            "studentsTo": 40,
+            "rollFrom": "IT-21",
+            "rollTo": "IT-40"
+        },
+        {
+            "id": "B3",
+            "name": "Batch 3",
+            "studentsFrom": 41,
+            "studentsTo": 60,
+            "rollFrom": "IT-41",
+            "rollTo": "IT-60"
+        },
+        {
+            "id": "B4",
+            "name": "Batch 4",
+            "studentsFrom": 61,
+            "studentsTo": 80,
+            "rollFrom": "IT-61",
+            "rollTo": "IT-80"
+        }
+    ],
+
+    "periods": [
+        {
+            "id": 1,
+            "start": "10:30",
+            "end": "11:30",
+            "label": "10:30 AM - 11:30 AM"
+        },
+        {
+            "id": 2,
+            "start": "11:30",
+            "end": "12:30",
+            "label": "11:30 AM - 12:30 PM"
+        },
+        {
+            "id": 3,
+            "start": "13:00",
+            "end": "14:00",
+            "label": "01:00 PM - 02:00 PM"
+        },
+        {
+            "id": 4,
+            "start": "14:00",
+            "end": "15:00",
+            "label": "02:00 PM - 03:00 PM"
+        },
+        {
+            "id": 5,
+            "start": "15:10",
+            "end": "16:10",
+            "label": "03:10 PM - 04:10 PM"
+        },
+        {
+            "id": 6,
+            "start": "16:10",
+            "end": "17:10",
+            "label": "04:10 PM - 05:10 PM"
+        },
+        {
+            "id": 7,
+            "start": "17:10",
+            "end": "18:10",
+            "label": "05:10 PM - 06:10 PM"
+        }
+    ],
+
+    "subjects": [
+        {
+            "code": "MATHS",
+            "name": "Mathematics-1"
+        },
+        {
+            "code": "CSE",
+            "name": "Communication Skills in English"
+        },
+        {
+            "code": "S&Y",
+            "name": "Sports & Yoga"
+        },
+        {
+            "code": "CHEM",
+            "name": "Engineering Chemistry"
+        },
+        {
+            "code": "PP",
+            "name": "Python Programming"
+        },
+        {
+            "code": "IIS",
+            "name": "Introduction to IT Systems"
+        },
+        {
+            "code": "PHP",
+            "name": "Web Development using PHP"
+        }
+    ],
+
+    "faculty": [
+        {
+            "code": "DRG",
+            "name": "Dhaval R Gandhi"
+        },
+        {
+            "code": "DND",
+            "name": "Dharmesh N Dhangar"
+        },
+        {
+            "code": "CAG",
+            "name": "Chintan A Gang"
+        },
+        {
+            "code": "SRK",
+            "name": "Swati R Katara"
+        },
+        {
+            "code": "UDS",
+            "name": "Umang D Shukla"
+        },
+        {
+            "code": "HJH",
+            "name": "Dr. H. J. Hajiyani"
+        },
+        {
+            "code": "PKP",
+            "name": "Papesh K Padhare"
+        },
+        {
+            "code": "AHR",
+            "name": "Asmanbanu H Rajavada"
+        },
+        {
+            "code": "TMP",
+            "name": "Tarun M Patel"
+        },
+        {
+            "code": "JAP",
+            "name": "J. A. Patel"
+        },
+        {
+            "code": "SAM",
+            "name": "Samiha A Mukardamwala"
+        },
+        {
+            "code": "DJD",
+            "name": "Dimple J Dave"
+        },
+        {
+            "code": "JBV",
+            "name": "Jayesh B Vasava"
+        }
+    ],
+
+"breaks": [
+    {
+        "type": "recess",
+        "title": "Recess",
+        "startTime": "12:30 PM",
+        "endTime": "01:00 PM",
+        "afterPeriod": 2
+    },
+    {
+        "type": "short-break",
+        "title": "10 Min Break",
+        "startTime": "03:00 PM",
+        "endTime": "03:10 PM",
+        "afterPeriod": 4
+    }
+],
+
+    "schedule": [
+
+    {
+        "day": "Monday",
+        "period": 1,
+        "endPeriod":2,
+        "type": "lab",
+        "groups": [
+            {
+                "batches": ["B1"],
+                "subject": "PHP",
+                "faculty": "CAG",
+                "room": "IT-10"
+            },
+            {
+                "batches": ["B2"],
+                "subject": "PHP",
+                "faculty": "V1",
+                "room": "IT-10"
+            },
+            {
+                "batches": ["B3"],
+                "subject": "PHP",
+                "faculty": "DRG",
+                "room": "IT-11"
+            },
+            {
+                "batches": ["B4"],
+                "subject": "PHP",
+                "faculty": "DND",
+                "room": "IT-11"
+            }
+        ]
+    },
+
+   
+
+    {
+        "day": "Monday",
+        "period": 3,
+        "type": "theory",
+        "subject": "IIS",
+        "faculty": "DND",
+        "batches": ["B1", "B2", "B3", "B4"],
+        "room": "IT-06"
+    },
+
+    {
+        "day": "Monday",
+        "period": 4,
+        "type": "theory",
+        "subject": "PP",
+        "faculty": "CAG",
+        "batches": ["B1", "B2", "B3", "B4"],
+        "room": "IT-06"
+    },
+
+    {
+        "day": "Monday",
+        "period": 5,
+        "endPeriod": 6,
+        "type": "lab",
+        "groups": [
+            {
+                "batches": ["B1"],
+                "subject": "CHEM",
+                "faculty": "TMP",
+                "room": "IT-110"
+            },
+            {
+                "batches": ["B2"],
+                "subject": "CHEM",
+                "faculty": "HJH",
+                "room": "IT-110"
+            },
+            {
+                "batches": ["B3"],
+                "subject": "CHEM",
+                "faculty": "V2",
+                "room": "IT-110"
+            },
+            {
+                "batches": ["B4"],
+                "subject": "CHEM",
+                "faculty": "V3",
+                "room": "IT-110"
+            }
+        ]
+    },
+
+{
+    "day": "Tuesday",
+    "period": 3,
+    "type": "theory",
+    "subject": "PP",
+    "faculty": "CAG",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Tuesday",
+    "period": 4,
+    "type": "theory",
+    "subject": "MATHS",
+    "faculty": "JAP",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Tuesday",
+    "period": 5,
+    "endPeriod": 6,
+    "type": "lab",
+    "groups": [
+        {
+            "batches": ["B1"],
+            "subject": "IIS",
+            "faculty": "DND",
+            "room": "IT-11"
+        },
+        {
+            "batches": ["B2"],
+            "subject": "IIS",
+            "faculty": "PKP",
+            "room": "IT-11"
+        },
+        {
+            "batches": ["B3"],
+            "subject": "PP",
+            "faculty": "CAG",
+            "room": "IT-10"
+        },
+        {
+            "batches": ["B4"],
+            "subject": "PP",
+            "faculty": "V1",
+            "room": "IT-10"
+        }
+    ]
+}
+,
+{
+    "day": "Wednesday",
+    "period": 1,
+    "type": "theory",
+    "subject": "CSE",
+    "faculty": "SRK",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Wednesday",
+    "period": 2,
+    "type": "theory",
+    "subject": "CHEM",
+    "faculty": "TMP",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Wednesday",
+    "period": 3,
+    "type": "theory",
+    "subject": "IIS",
+    "faculty": "DND",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Wednesday",
+    "period": 4,
+    "type": "theory",
+    "subject": "PP",
+    "faculty": "CAG",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Wednesday",
+    "period": 5,
+    "type": "tutorial",
+    "subject": "MATHS",
+    "faculty": "AHR",
+    "facultyAdditional": ["DKA", "JBV"],
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Wednesday",
+    "period": 6,
+    "endPeriod": 7,
+    "type": "lab",
+    "groups": [
+        {
+            "batches": ["B1", "B2"],
+            "subject": "S&Y",
+            "faculty": "DND",
+            "facultyAdditional": ["V3"],
+            "room": "IT-06"
+        },
+        {
+            "batches": ["B3", "B4"],
+            "subject": "S&Y",
+            "faculty": "UDS",
+            "facultyAdditional": ["V4"],
+            "room": "IT-06"
+        }
+    ]
+},
+
+{
+    "day": "Thursday",
+    "period": 1,
+    "endPeriod": 2,
+    "type": "lab",
+    "groups": [
+        {
+            "batches": ["B1", "B2"],
+            "subject": "CSE",
+            "faculty": "SRK",
+            "room": "IT-06"
+        },
+        {
+            "batches": ["B3", "B4"],
+            "subject": "CSE",
+            "faculty": "SAM",
+            "facultyAdditional": ["V4"],
+            "room": "IT-111"
+        }
+    ]
+},
+
+{
+    "day": "Thursday",
+    "period": 3,
+    "type": "theory",
+    "subject": "CHEM",
+    "faculty": "TMP",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Thursday",
+    "period": 4,
+    "type": "theory",
+    "subject": "MATHS",
+    "faculty": "JAP",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Thursday",
+    "period": 5,
+    "endPeriod": 6,
+    "type": "lab",
+    "groups": [
+        {
+            "batches": ["B1", "B2"],
+            "subject": "PHP",
+            "faculty": "CAG",
+            "room": "IT-10"
+        },
+        {
+            "batches": ["B3", "B4"],
+            "subject": "PHP",
+            "faculty": "V1",
+            "room": "IT-11"
+        }
+    ]
+}
+
+,
+{
+    "day": "Friday",
+    "period": 1,
+    "endPeriod": 2,
+    "type": "lab",
+    "groups": [
+        {
+            "batches": ["B1"],
+            "subject": "PHP",
+            "faculty": "CAG",
+            "room": "IT-10"
+        },
+        {
+            "batches": ["B2"],
+            "subject": "PHP",
+            "faculty": "V1",
+            "room": "IT-10"
+        },
+        {
+            "batches": ["B3"],
+            "subject": "IIS",
+            "faculty": "DND",
+            "room": "IT-11"
+        },
+        {
+            "batches": ["B4"],
+            "subject": "IIS",
+            "faculty": "V2",
+            "room": "IT-11"
+        }
+    ]
+},
+
+{
+    "day": "Friday",
+    "period": 3,
+    "type": "theory",
+    "subject": "CHEM",
+    "faculty": "HJH",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Friday",
+    "period": 4,
+    "type": "theory",
+    "subject": "MATHS",
+    "faculty": "AHR",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Friday",
+    "period": 5,
+    "type": "theory",
+    "subject": "CSE",
+    "faculty": "SAM",
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+},
+
+{
+    "day": "Friday",
+    "period": 6,
+    "type": "tutorial",
+    "subject": "PHP",
+    "faculty": "CAG",
+    "facultyAdditional": ["PKP", "V1"],
+    "batches": ["B1", "B2", "B3", "B4"],
+    "room": "IT-06"
+}
+]
+}

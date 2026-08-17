@@ -480,13 +480,13 @@
     "groups": [
         {
             "batches": ["B1"],
-            "subject": "PHP",
+            "subject": "PP",
             "faculty": "CAG",
             "room": "IT-10"
         },
         {
             "batches": ["B2"],
-            "subject": "PHP",
+            "subject": "PP",
             "faculty": "V1",
             "room": "IT-10"
         },

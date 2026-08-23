@@ -415,17 +415,28 @@
     "type": "lab",
     "groups": [
         {
-            "batches": ["B1", "B2"],
+            "batches": ["B1"],
             "subject": "CSE",
             "faculty": "SRK",
             "room": "IT-06"
         },
         {
-            "batches": ["B3", "B4"],
+            "batches": ["B2"],
+            "subject": "CSE",
+            "faculty": "DJD",
+            "room": "IT-06"
+        },
+        {
+            "batches": ["B3"],
             "subject": "CSE",
             "faculty": "SAM",
-            "facultyAdditional": ["V4"],
-            "room": "IT-111"
+            "room": "IT-06"
+        },
+        {
+            "batches": ["B4"],
+            "subject": "CSE",
+            "faculty": "V4",
+            "room": "IT-06"
         }
     ]
 },
@@ -435,7 +446,7 @@
     "period": 3,
     "type": "theory",
     "subject": "CHEM",
-    "faculty": "TMP",
+    "faculty": "HJH",
     "batches": ["B1", "B2", "B3", "B4"],
     "room": "IT-06"
 },
@@ -457,15 +468,27 @@
     "type": "lab",
     "groups": [
         {
-            "batches": ["B1", "B2"],
+            "batches": ["B1"],
             "subject": "PHP",
             "faculty": "CAG",
             "room": "IT-10"
         },
         {
-            "batches": ["B3", "B4"],
+            "batches": ["B2"],
             "subject": "PHP",
             "faculty": "V1",
+            "room": "IT-10"
+        },
+        {
+            "batches": ["B3"],
+            "subject": "PHP",
+            "faculty": "DRG",
+            "room": "IT-11"
+        },
+        {
+            "batches": ["B4"],
+            "subject": "PHP",
+            "faculty": "UDS",
             "room": "IT-11"
         }
     ]
